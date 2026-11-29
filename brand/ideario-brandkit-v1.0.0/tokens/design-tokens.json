@@ -1,0 +1,12 @@
+{
+  "name": "Ideário",
+  "version": "1.0.0",
+  "colors": {
+    "ink": "#152B30",
+    "jade": "#147965",
+    "mint": "#59C6AA",
+    "paper": "#F7F8F4",
+    "muted": "#B0C0BD"
+  },
+  "fontStack": "Inter,system-ui,sans-serif"
+}
