@@ -1,10 +1,12 @@
 # Publicação de versões
 
-1. Atualize as duas versões nos manifestos e `CHANGELOG.md`.
-2. Execute `python scripts/verify_package.py`.
-3. Publique a mudança no `main`; a CI verifica habilidades, pacote e segurança básica.
-4. Para a **primeira publicação beta**, a workflow `.github/workflows/release.yml` é acionada em `main`: verifica o pacote e, se ainda não houver release, cria a tag `v0.5.3` e a pré-release com ZIP e SHA-256. Essa automação tenta agir apenas para a primeira versão.
-5. Confira [Releases](https://github.com/joaohenrique7950/projeto-ideario/releases). Se falhar por permissões, habilite **Settings → Actions → General → Workflow permissions → Read and write** e execute `workflow_dispatch` de novo. Aponte o erro específico se houver outras políticas.
-6. Em versões seguintes, atualize o workflow e use uma tag compatível com o manifest, com revisão de semver.
+1. Altere as versões de `plugin.json` e `.codex-plugin/plugin.json` para o mesmo SemVer.
+2. Registre a mudança em `CHANGELOG.md` e `RELEASE_NOTES.md`, sem prometer recursos não testados.
+3. Execute `python scripts/verify_package.py` e `python scripts/package_plugin.py --tag v<versão> --output <arquivo>.zip`.
+4. Ao atualizar `main`, a CI valida o pacote e a automação `.github/workflows/release.yml` consulta o manifest, cria tag e **pré-release beta somente se a tag ainda não estiver publicada**.
+5. Confira [Releases](https://github.com/joaohenrique7950/projeto-ideario/releases). Se houver bloqueio de permissão, habilite **Settings → Actions → General → Workflow permissions → Read and write** e execute `workflow_dispatch` novamente.
+6. Nunca sobrescreva assets de uma release histórica. Avance a versão para publicar uma distribuição nova.
 
-Uma GitHub Release **não equivale** à publicação no diretório do ChatGPT. Não marque como estável antes dos testes independentes e da decisão de licenciamento.
+**Histórico:** primeira beta `v0.5.3`; atualização visual/distribuição `v0.5.4`. Identidade visual independente `1.0.0`.
+
+Uma GitHub Release não equivale a publicação no diretório ChatGPT. Instalação e isolamento entre duas contas e dois provedores continuam sem validação completa.

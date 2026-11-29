@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.3"><img alt="MVP beta v0.5.3" src="https://img.shields.io/badge/versão-v0.5.3%20beta-147965?style=flat-square" /></a>
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.4"><img alt="MVP beta v0.5.4" src="https://img.shields.io/badge/versão-v0.5.4%20beta-147965?style=flat-square" /></a>
   <a href="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml"><img alt="CI do Ideário" src="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml/badge.svg" /></a>
   <a href="docs/INSTALACAO.md"><img alt="Português" src="https://img.shields.io/badge/idioma-PT--BR-152B30?style=flat-square" /></a>
   <a href="docs/LICENCIAMENTO.md"><img alt="Licenciamento pendente" src="https://img.shields.io/badge/licença-pendente-657979?style=flat-square" /></a>
@@ -15,7 +15,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.3/ideario-contextual-v0.5.3.zip"><img alt="Baixar Ideário" src="https://img.shields.io/badge/BAIXAR%20IDEÁRIO-152B30?style=for-the-badge" /></a>
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip"><img alt="Baixar Ideário" src="https://img.shields.io/badge/BAIXAR%20IDEÁRIO-152B30?style=for-the-badge" /></a>
   <a href="docs/INSTALACAO.md"><img alt="Guia de instalação" src="https://img.shields.io/badge/COMO%20USAR-455D60?style=for-the-badge" /></a>
 </p>
 
@@ -39,7 +39,7 @@ O Ideário não transforma ideias automaticamente em produtos prontos: os protó
 
 ## Instalação e primeiros passos
 
-**1. Baixe o plugin beta:** [ideario-contextual-v0.5.3.zip](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.3/ideario-contextual-v0.5.3.zip). O ZIP da release é diferente do ZIP de código-fonte gerado automaticamente pelo GitHub.
+**1. Baixe o plugin beta:** [ideario-contextual-v0.5.4.zip](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip). O ZIP da release é diferente do ZIP de código-fonte gerado automaticamente pelo GitHub.
 
 **2. Confira compatibilidade:** a importação depende de um ambiente ChatGPT com suporte a pacotes de habilidades. Baixar um ZIP **não instala automaticamente** o plugin. Leia o [guia de instalação](docs/INSTALACAO.md).
 
@@ -86,7 +86,7 @@ Não apresentamos métricas ou validações de aprendizagem que não tenham sido
 
 ```bash
 python scripts/verify_package.py
-python scripts/package_plugin.py --tag v0.5.3 --output ideario-contextual-v0.5.3.zip
+python scripts/package_plugin.py --tag v0.5.4 --output ideario-contextual-v0.5.4.zip
 ```
 
 > O código do projeto ainda não possui licença open source definida. Publicação no GitHub não equivale a permissão geral de redistribuição comercial. Consulte [Licenciamento](docs/LICENCIAMENTO.md).
@@ -94,5 +94,5 @@ python scripts/package_plugin.py --tag v0.5.3 --output ideario-contextual-v0.5.3
 ---
 
 <div align="center">
-  <sub>Ideário · ideias em movimento, com contexto · MVP beta v0.5.3</sub>
+  <sub>Ideário · ideias em movimento, com contexto · MVP beta v0.5.4</sub>
 </div>

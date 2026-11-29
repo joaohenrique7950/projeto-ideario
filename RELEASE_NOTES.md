@@ -1,16 +1,21 @@
-# Ideário v0.5.3 — primeiro lançamento beta
+# Ideário v0.5.4 — identidade e distribuição (beta)
 
-**Primeira distribuição pública do pacote de habilidades do Ideário.** Não é publicação no diretório oficial do ChatGPT.
+Atualização do **MVP de habilidades do Ideário**. O produto continua em beta; esta release preserva a experiência e as 12 habilidades da v0.5.3.
 
-### Destaques
-- Mapa de relações com evidências, estados e navegação progressiva.
-- `/sugerir` com TL;DR explicativo e relações entre ideias.
-- **Ideário Lab**: compreensão contextual, escolhas significativas e contraprovas.
-- Ideias de qualquer domínio, não só aplicativos HTML.
-- Organização no GitHub e no Google Drive sob consentimento do usuário.
+## O que mudou
 
-### Download
-Baixe **`ideario-contextual-v0.5.3.zip`** e confira o arquivo `.sha256` anexo. Não confunda com os arquivos *Source code* gerados automaticamente pelo GitHub.
+- Ícone geométrico minimalista, legível e consistente em diferentes formatos.
+- Identidade visual 1.0.0 aplicada ao pacote distribuído: ícone do plugin, ícone de composição e favicons.
+- README aprimorado com navegação e botões direcionados para esta versão.
+- Melhorias de integridade do empacotamento e CI versionada.
+- O histórico da primeira release v0.5.3 permanece disponível.
 
-### Limites
-A instalação depende do suporte da plataforma. Plugin skill-only; sem painel persistente, backend ou renderização Three.js garantida. A validação com duas contas e os dois provedores ainda está pendente. Este lançamento é beta.
+## Baixar
+
+Use **`ideario-contextual-v0.5.4.zip`** anexado a esta release e o arquivo `.sha256` para conferir sua integridade. O ZIP de origem automático do GitHub não é o mesmo pacote do plugin.
+
+## Limites e privacidade
+
+Plugin de habilidades, sem backend/painel persistente, sem renderização Three.js universal garantida. Importação depende do suporte do ambiente ChatGPT; não significa publicação no diretório oficial. GitHub e Google Drive usam contas conectadas pelo próprio usuário. Armazenamento apenas após aprovação explícita. Testes com duas contas continuam pendentes.
+
+**Marca provisoriamente com direitos reservados.** Código ainda sem licença open source definida.

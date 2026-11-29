@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ideario-contextual",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "Ideário: organização visual e registro consentido de ideias multidisciplinares em GitHub ou Google Drive, com taxonomia por projeto e análise exploratória não diagnóstica.",
   "author": {
     "name": "Joao Henrique"

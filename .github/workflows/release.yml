@@ -1,4 +1,4 @@
-name: Primeiro lancamento beta
+name: Publicar MVP beta versionado
 on:
   push:
     branches: [main]
@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: primeira-release-ideario
+  group: release-ideario
   cancel-in-progress: false
 jobs:
   release:
@@ -20,20 +20,23 @@ jobs:
       - name: Validar e empacotar
         run: |
           python scripts/verify_package.py
-          python scripts/package_plugin.py --tag v0.5.3 --output ideario-contextual-v0.5.3.zip
-          sha256sum ideario-contextual-v0.5.3.zip > ideario-contextual-v0.5.3.zip.sha256
-      - name: Publicar tag e release apenas se ausente
+          VERSION=$(python -c 'import json; print(json.load(open("plugin.json"))["version"])')
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          python scripts/package_plugin.py --tag "v$VERSION" --output "ideario-contextual-v$VERSION.zip"
+          sha256sum "ideario-contextual-v$VERSION.zip" > "ideario-contextual-v$VERSION.zip.sha256"
+      - name: Criar release da versão se ainda não existir
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v0.5.3 >/dev/null 2>&1; then
-            echo 'v0.5.3 ja publicada; nenhuma alteracao.'
+          TAG="v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "$TAG já publicada; manter release histórica imutável."
             exit 0
           fi
-          gh release create v0.5.3 \
-            ideario-contextual-v0.5.3.zip \
-            ideario-contextual-v0.5.3.zip.sha256 \
+          gh release create "$TAG" \
+            "ideario-contextual-$TAG.zip" \
+            "ideario-contextual-$TAG.zip.sha256" \
             --target "$GITHUB_SHA" \
-            --title "Ideário v0.5.3 — MVP beta" \
+            --title "Ideário $TAG — MVP beta" \
             --notes-file RELEASE_NOTES.md \
             --prerelease

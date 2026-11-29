@@ -1,9 +1,10 @@
 # Estado dos testes
 
 ## Validação local automatizada
-- Manifestos consistentes na versão `0.5.3`.
+- Manifestos consistentes na versão `0.5.4`.
 - 12 habilidades com frontmatter esperado.
-- Arquivos obrigatórios e logotipos presentes.
+- Arquivos obrigatórios e novos logotipos presentes, com verificações de assinatura PNG e dimensões 512×512 / 128×128.
+- Assets visuais derivados de uma identidade geométrica 1.0.0 já integrada ao repositório.
 - ZIP de distribuição construído sem Git, workflows ou dados privados.
 
 ## Pendente para beta de larga distribuição
