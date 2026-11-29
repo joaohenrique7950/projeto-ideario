@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Política de segurança
+    url: https://github.com/joaohenrique7950/projeto-ideario/blob/main/SECURITY.md
+    about: Não divulgue vulnerabilidades publicamente

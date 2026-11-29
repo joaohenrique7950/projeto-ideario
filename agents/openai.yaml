@@ -1,0 +1,6 @@
+interface:
+  display_name: Ideário
+  short_description: Investiga ideias com evidências e consentimento.
+  default_prompt: Use /ideario-setup para preparar minha conta, fontes autorizadas e repositório antes de registrar qualquer ideia.
+policy:
+  allow_implicit_invocation: true

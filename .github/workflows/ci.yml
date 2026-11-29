@@ -1,0 +1,22 @@
+name: Validacao do Ideario
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verificar pacote
+        run: |
+          python scripts/verify_package.py
+          python scripts/package_plugin.py --tag v0.5.3 --output /tmp/ideario-contextual-v0.5.3.zip
+          python -c "import zipfile; p='/tmp/ideario-contextual-v0.5.3.zip'; z=zipfile.ZipFile(p); assert z.testzip() is None; assert len([n for n in z.namelist() if n.endswith('/SKILL.md')])==12; print('ZIP OK')"

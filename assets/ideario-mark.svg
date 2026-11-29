@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ideário: ideias que se ramificam">
+<rect x="1" y="1" width="62" height="62" rx="17" fill="#172A36"/>
+<g fill="none" stroke="#F7F8F0" stroke-width="5.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M32 48 L32 35"/>
+  <path d="M32 35 C32 29 27 27 22 23"/>
+  <path d="M32 35 C32 29 37 27 42 23"/>
+  <path d="M32 35 L32 21"/>
+</g>
+<circle cx="20" cy="21" r="5.6" fill="#F7F8F0"/>
+<circle cx="44" cy="21" r="5.6" fill="#F7F8F0"/>
+<circle cx="32" cy="15" r="5.6" fill="#C5EF8C"/>
+<circle cx="32" cy="49" r="5.5" fill="#C5EF8C"/>
+</svg>

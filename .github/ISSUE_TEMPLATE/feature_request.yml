@@ -1,0 +1,17 @@
+name: Sugerir melhoria
+description: Proponha uma melhoria de comportamento ou experiência
+title: "[Melhoria] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema que pretende resolver
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposta e critérios de sucesso
+    validations:
+      required: true

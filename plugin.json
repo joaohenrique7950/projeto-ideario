@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ideario-contextual",
+  "version": "0.5.3",
+  "description": "Ideário: organização visual e registro consentido de ideias multidisciplinares em GitHub ou Google Drive, com taxonomia por projeto e análise exploratória não diagnóstica.",
+  "author": {
+    "name": "Joao Henrique"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Ideário",
+        "shortDescription": "Ideias com contexto",
+        "longDescription": "Ideário organiza ideias de qualquer área, com mapas contextuais e Ideário Lab: protótipos sob demanda que ajudam a compreender, experimentar e questionar hipóteses, em linguagem acessível. Persistência apenas com consentimento. Sem motor multimodal universal, painel próprio ou Three.js validado.",
+        "developerName": "Joao Henrique",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Configurar o Ideário e conferir pendências de setup.",
+          "Mostre um mapa compacto e navegável das ideias autorizadas.",
+          "Proponha um protótipo adequado a esta ideia, não necessariamente em HTML.",
+          "Revisar propostas de ideias e perguntar antes de salvar no GitHub."
+        ],
+        "logo": "./assets/ideario-logo-512.png",
+        "composerIcon": "./assets/ideario-composer-128.png"
+      }
+    }
+  }
+}

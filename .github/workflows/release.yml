@@ -1,0 +1,39 @@
+name: Primeiro lancamento beta
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: primeira-release-ideario
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'joaohenrique7950/projeto-ideario'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar e empacotar
+        run: |
+          python scripts/verify_package.py
+          python scripts/package_plugin.py --tag v0.5.3 --output ideario-contextual-v0.5.3.zip
+          sha256sum ideario-contextual-v0.5.3.zip > ideario-contextual-v0.5.3.zip.sha256
+      - name: Publicar tag e release apenas se ausente
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.5.3 >/dev/null 2>&1; then
+            echo 'v0.5.3 ja publicada; nenhuma alteracao.'
+            exit 0
+          fi
+          gh release create v0.5.3 \
+            ideario-contextual-v0.5.3.zip \
+            ideario-contextual-v0.5.3.zip.sha256 \
+            --target "$GITHUB_SHA" \
+            --title "Ideário v0.5.3 — MVP beta" \
+            --notes-file RELEASE_NOTES.md \
+            --prerelease
