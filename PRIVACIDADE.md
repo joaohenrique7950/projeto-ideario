@@ -1,9 +1,20 @@
-# Privacidade — Ideário MVP
+# Como o Ideário lida com suas ideias
 
-O pacote distribuído não inclui banco de dados, backend, chaves secretas, telemetria ou acervo do mantenedor. As habilidades instruem o assistente a analisar apenas informações acessíveis e autorizadas. GitHub e Google Drive podem ser usados pelo usuário em sua própria conta, sujeitos às permissões e às políticas de seus serviços.
+A regra é simples: **você escolhe o que guardar**.
 
-**Nada é salvo automaticamente.** Fichas, imagens, mapas e protótipos precisam de consentimento explícito e prévia. Dados sensíveis exigem autorização específica antes de análise ou persistência. O usuário pode revogar permissões dos conectores pela interface dos provedores/ChatGPT.
+O Ideário pode ajudar a escrever e organizar uma ficha, mas deve mostrar o conteúdo antes de salvá-la. O mesmo vale para mapas, protótipos e mudanças em arquivos que já existem.
 
-Exclusão de arquivos em Git não apaga automaticamente histórico de commits. Não envie segredos, senhas ou dados de terceiros para Issues públicas. Consulte `references/FLUXOS_DE_CONSENTIMENTO.md` e `SECURITY.md`.
+Ele não traz um servidor ou banco de dados próprio para armazenar seu acervo. Se você decidir usar GitHub ou Google Drive, serão usadas as permissões concedidas à sua conta nesses serviços.
 
-Esta é uma declaração do pacote MVP, não uma garantia sobre infraestrutura e retenção do ChatGPT ou provedores externos.
+Você também pode conversar e testar ideias sem conectar um acervo. Nesse caso, não existe uma gravação automática do Ideário em GitHub ou Drive.
+
+Alguns cuidados continuam importantes:
+
+- Informações sensíveis merecem uma autorização específica antes de serem analisadas ou guardadas.
+- Não publique senhas, tokens ou dados privados nas issues deste repositório.
+- Apagar um arquivo do GitHub não significa apagar todas as versões que podem existir no histórico do Git.
+- O uso de ChatGPT, GitHub e Google Drive continua sujeito às políticas de privacidade e retenção de cada serviço.
+
+Para ver as regras de aprovação em detalhe, consulte [fluxos de consentimento](references/FLUXOS_DE_CONSENTIMENTO.md).
+
+[Voltar ao README](README.md)

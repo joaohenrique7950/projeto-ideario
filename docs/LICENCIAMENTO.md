@@ -1,9 +1,11 @@
-# Licenciamento
+# Sobre o uso do projeto e da marca
 
-**Pendente de decisão do titular.** Este repositório não inclui uma licença open source. A visibilidade pública do GitHub permite a leitura e os usos autorizados pelos termos aplicáveis da plataforma, mas **não concede automaticamente permissão geral para modificar, redistribuir ou explorar comercialmente o código**. Antes de aceitar contribuições ou promover uma distribuição aberta, o mantenedor deve escolher e publicar a licença apropriada.
+O Ideário foi publicado para que outras pessoas possam conhecê-lo, testá-lo e acompanhar seu desenvolvimento.
 
-## Identidade e marca
+Ainda não foi escolhida uma licença aberta para o código do plugin. Por enquanto, a publicação no GitHub não é uma autorização geral para redistribuir versões modificadas ou explorar o projeto comercialmente.
 
-**AQ05-A aprovada:** a marca, o símbolo, os nomes e os materiais de identidade visual do Ideário têm direitos reservados provisoriamente. Sua inclusão no repositório público e no ZIP de distribuição não concede licença autônoma de exploração comercial, modificação ou registro de marca por terceiros.
+A identidade visual — nome, símbolo e peças gráficas — também permanece reservada até que exista uma política de uso mais definida.
 
-A licença do código do plugin permanece pendente de escolha separada. A política deverá ser revista caso o projeto adote uma licença de código aberto.
+Essas decisões podem mudar quando o projeto amadurecer. Elas não impedem que você abra issues, dê sugestões ou converse sobre melhorias.
+
+[Voltar ao README](../README.md)
