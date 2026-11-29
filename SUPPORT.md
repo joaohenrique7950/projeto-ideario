@@ -1,12 +1,13 @@
-# Precisa de ajuda?
+# Suporte
 
-Se algo não saiu como esperado, conta o que aconteceu. Um relato simples costuma ajudar mais do que uma descrição enorme.
+Dúvidas, problemas de instalação e sugestões podem ser encaminhados pelo sistema de [issues do repositório](https://github.com/joaohenrique7950/projeto-ideario/issues/new/choose).
 
-- **Não conseguiu instalar?** Comece pelo [guia de instalação](docs/INSTALACAO.md).
-- **Encontrou um erro?** [Abra uma issue](https://github.com/joaohenrique7950/projeto-ideario/issues/new/choose) com os passos que tentou.
-- **Teve uma ideia para melhorar o plugin?** Use o mesmo espaço e conte qual problema ela resolveria.
-- **Descobriu uma falha de segurança?** Veja [como avisar em particular](SECURITY.md), sem publicar dados sensíveis.
+Antes de registrar uma questão, recomenda-se consultar o [guia de instalação](docs/INSTALACAO.md) e verificar se já existe uma discussão relacionada ao assunto.
 
-O Ideário é mantido como um projeto beta, então não há atendimento com prazo garantido. Isso também significa que relatos claros fazem bastante diferença.
+Ao comunicar um problema, descreva o procedimento realizado, o resultado esperado, o comportamento observado e, quando pertinente, a versão utilizada. Essas informações facilitam a análise e a reprodução da ocorrência.
+
+Questões de segurança devem seguir as orientações de [SECURITY.md](SECURITY.md), sem exposição pública de informações sensíveis.
+
+O Ideário é mantido em caráter experimental, sem compromisso de prazo de atendimento.
 
 [Voltar ao README](README.md)

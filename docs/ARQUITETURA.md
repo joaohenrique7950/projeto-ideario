@@ -1,27 +1,25 @@
-# Como o Ideário funciona por dentro
+# Estrutura do Ideário
 
-O Ideário, por enquanto, é um conjunto de **12 habilidades** que orientam o ChatGPT a trabalhar com ideias. Elas não formam um aplicativo independente.
+O Ideário é composto, nesta fase, por **12 habilidades** destinadas à análise, à organização e à exploração de ideias no ChatGPT. O conjunto não constitui um aplicativo independente nem possui serviço próprio de execução em segundo plano.
 
-Pense no processo assim:
+## Funcionamento
 
-1. Você traz uma ideia ou autoriza a leitura de algumas fontes.
-2. O Ideário ajuda a examinar o assunto: problemas, conexões, dúvidas e possibilidades.
-3. Se fizer sentido, ele mostra um mapa ou propõe uma experiência para testar o conceito.
-4. Caso você queira registrar algo, ele apresenta uma prévia e pede confirmação.
-5. Só depois dessa confirmação deve usar o conector autorizado — como GitHub ou Google Drive — para fazer a gravação.
+A utilização parte de uma ideia apresentada pelo usuário ou de fontes às quais tenha sido concedido acesso. A partir desse material, o Ideário pode examinar a proposta, identificar relações com outras ideias e oferecer representações que facilitem sua compreensão.
 
-Isso explica uma característica importante do projeto: **analisar uma ideia não é a mesma coisa que salvá-la**.
+Quando há intenção de registrar o resultado, o processo inclui a apresentação de uma prévia e a aprovação do conteúdo e do destino. Somente após essa autorização deve ser realizada a operação de gravação por meio de um conector disponível, como GitHub ou Google Drive.
 
-## E os protótipos?
+Essa separação entre análise e armazenamento é uma decisão central do projeto.
 
-Um protótipo pode ajudar a entender uma situação sem ser uma implementação completa. Por isso, o Ideário deve distinguir entre uma hipótese, uma demonstração, código escrito e um recurso que realmente foi executado e testado.
+## Representações e protótipos
 
-O formato depende do assunto e do ambiente. Um mapa ou uma atividade guiada pode ser mais útil que uma tela HTML. Modelos 3D e Three.js são possibilidades a explorar, não recursos garantidos.
+A escolha de formato depende do problema examinado. Uma explicação orientada, um mapa de relações ou uma simulação simples podem ser mais adequados que uma interface visual.
 
-## O que não existe ainda
+Os protótipos devem identificar as premissas utilizadas e distinguir uma demonstração ilustrativa de uma implementação efetivamente executada. Recursos tridimensionais, inclusive Three.js, permanecem condicionados à disponibilidade e à validação do ambiente.
 
-Não há um serviço do Ideário rodando em segundo plano, nem um painel permanente de ideias, uma API própria ou um banco centralizado. As relações entre fichas podem ser reconstruídas a partir de informações autorizadas, mas não são mantidas por um grafo persistente do plugin.
+## Limites atuais
 
-Para conhecer as decisões de produto e os testes feitos até agora, consulte os arquivos de \`references/\`.
+O Ideário ainda não possui painel persistente, banco de dados centralizado ou serviço de indexação em segundo plano. As relações entre ideias são reconstruídas conforme as fontes autorizadas, sem presumir um grafo universal de informações.
+
+O histórico de decisões, os contratos de comportamento e os critérios de testes estão disponíveis na pasta [references](../references).
 
 [Voltar ao README](../README.md)

@@ -1,37 +1,37 @@
-# Como começar com o Ideário
+# Instalação do Ideário
 
-O Ideário ainda está em **beta**. Ele funciona como um conjunto de habilidades para o ChatGPT, e não como um aplicativo que você abre no celular ou no computador.
+O Ideário é distribuído como um pacote de habilidades para o ChatGPT. Não se trata de um aplicativo independente, e sua instalação depende dos recursos disponíveis no ambiente em que será utilizado.
 
-## 1. Pegue o pacote certo
+## Obtenção do pacote
 
-Baixe o [Ideário v0.5.4](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip).
+A versão atual é a **0.5.4 (beta)**. O arquivo de distribuição está disponível na [página da release](https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.4):
 
-O arquivo deve se chamar \`ideario-contextual-v0.5.4.zip\`. Os botões automáticos “Source code” do GitHub baixam o repositório de desenvolvimento, não esse pacote.
+[`ideario-contextual-v0.5.4.zip`](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip)
 
-## 2. Veja se seu ambiente aceita importá-lo
+Os arquivos *Source code* disponibilizados automaticamente pelo GitHub não devem ser confundidos com o pacote preparado para distribuição.
 
-A instalação depende dos recursos oferecidos pela sua conta, organização ou ambiente ChatGPT. **Nem toda conta tem importação de pacotes de habilidades**, então não seria correto prometer um botão universal de instalação.
+## Compatibilidade
 
-Se seu ambiente oferecer importação de plugins compatíveis, siga as instruções apresentadas nele e selecione o ZIP.
+A importação de plugins ou pacotes de habilidades não está disponível em todas as contas e ambientes do ChatGPT. Caso o ambiente utilizado ofereça uma opção compatível de importação, o arquivo ZIP poderá ser selecionado por esse mecanismo.
 
-Se não oferecer, você ainda pode ler o código e os exemplos deste repositório, mas o download sozinho não instala o Ideário.
+Se essa opção não estiver disponível, o download do arquivo não instalará o Ideário. O repositório permanece acessível para consulta ao código e à documentação.
 
-## 3. Comece conversando
+## Primeira utilização
 
-Quando o Ideário estiver disponível, experimente:
+Com o plugin disponível, inicie uma conversa descrevendo uma proposta que deseja examinar. Por exemplo:
 
-> Ideário, tenho algumas ideias espalhadas e queria organizá-las. Por onde começamos?
+> “Ideário, gostaria de organizar uma ideia de pesquisa e identificar questões que ainda precisam ser esclarecidas.”
 
-Você não precisa configurar um repositório logo de início. Primeiro dá para conversar, explorar alternativas e experimentar a forma de apresentar uma ideia.
+Para começar, não é necessário configurar um acervo externo. A análise e a elaboração de propostas podem ser feitas sem gravação automática.
 
-## 4. Se quiser guardar as ideias
+## Configuração de um acervo
 
-O Ideário pode trabalhar com um repositório GitHub ou com arquivos Google Drive **da sua própria conta**, quando os conectores necessários estiverem disponíveis e autorizados.
+O Ideário pode utilizar GitHub ou Google Drive, conforme os conectores disponíveis e as autorizações concedidas pelo usuário.
 
-Ele deve mostrar o conteúdo e o destino antes de salvar qualquer coisa. Sem conector, dá para continuar explorando ideias sem gravação automática.
+Antes de registrar informações, o plugin deve apresentar uma prévia do conteúdo e do destino da gravação. O acesso a uma conta não constitui autorização geral para modificar seus arquivos.
 
-## Alguma coisa não funcionou?
+## Dificuldades de instalação
 
-Abra uma [issue](https://github.com/joaohenrique7950/projeto-ideario/issues/new/choose) contando em qual etapa parou, qual mensagem apareceu e qual ambiente você está usando. Não compartilhe tokens, senhas ou conteúdo de um acervo privado.
+Caso ocorra algum problema, registre uma [issue](https://github.com/joaohenrique7950/projeto-ideario/issues/new/choose) com a etapa em que a dificuldade surgiu, a mensagem apresentada e o ambiente utilizado. Não inclua credenciais ou informações privadas.
 
-[Voltar ao início](../README.md) · [Ajuda](../SUPPORT.md)
+[Voltar à apresentação do projeto](../README.md)

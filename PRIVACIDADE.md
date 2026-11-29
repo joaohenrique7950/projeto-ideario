@@ -1,20 +1,20 @@
-# Como o Ideário lida com suas ideias
+# Privacidade e armazenamento
 
-A regra é simples: **você escolhe o que guardar**.
+O Ideário foi concebido para auxiliar a elaboração e a organização de ideias sem presumir que todas as informações discutidas devam ser armazenadas.
 
-O Ideário pode ajudar a escrever e organizar uma ficha, mas deve mostrar o conteúdo antes de salvá-la. O mesmo vale para mapas, protótipos e mudanças em arquivos que já existem.
+A criação ou a alteração de fichas, mapas e protótipos depende da apresentação prévia do conteúdo e de uma autorização específica do usuário. O mesmo princípio se aplica à escolha do serviço em que o arquivo será registrado.
 
-Ele não traz um servidor ou banco de dados próprio para armazenar seu acervo. Se você decidir usar GitHub ou Google Drive, serão usadas as permissões concedidas à sua conta nesses serviços.
+O pacote não inclui servidor nem banco de dados próprios. Quando o usuário opta por utilizar GitHub ou Google Drive, as operações ocorrem por meio dos conectores disponíveis e das permissões concedidas a cada serviço.
 
-Você também pode conversar e testar ideias sem conectar um acervo. Nesse caso, não existe uma gravação automática do Ideário em GitHub ou Drive.
+É possível desenvolver e examinar ideias sem vincular um acervo externo. Nesse caso, o Ideário não realiza gravações automáticas nesses serviços.
 
-Alguns cuidados continuam importantes:
+## Cuidados necessários
 
-- Informações sensíveis merecem uma autorização específica antes de serem analisadas ou guardadas.
-- Não publique senhas, tokens ou dados privados nas issues deste repositório.
-- Apagar um arquivo do GitHub não significa apagar todas as versões que podem existir no histórico do Git.
-- O uso de ChatGPT, GitHub e Google Drive continua sujeito às políticas de privacidade e retenção de cada serviço.
+- Informações pessoais sensíveis exigem autorização específica antes de sua análise ou persistência.
+- Senhas, tokens e dados privados não devem ser incluídos em issues públicas.
+- A exclusão de um arquivo no GitHub não elimina necessariamente as versões registradas no histórico de commits.
+- O tratamento dos dados pelo ChatGPT e pelos serviços conectados permanece sujeito às políticas de cada plataforma.
 
-Para ver as regras de aprovação em detalhe, consulte [fluxos de consentimento](references/FLUXOS_DE_CONSENTIMENTO.md).
+As regras detalhadas de consentimento estão documentadas em [Fluxos de consentimento](references/FLUXOS_DE_CONSENTIMENTO.md).
 
 [Voltar ao README](README.md)

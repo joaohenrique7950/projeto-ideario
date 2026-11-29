@@ -1,131 +1,92 @@
 <div align="center">
-  <img src="assets/readme-hero.svg" alt="Ideário — ideias em movimento, com contexto" width="100%" />
+  <img src="assets/readme-hero.svg" alt="Identidade visual do Ideário" width="100%" />
 
-  <p><strong>Um lugar para pensar melhor sobre as ideias que você ainda está construindo.</strong></p>
+  <p><strong>Organização, desenvolvimento e exploração de ideias com contexto.</strong></p>
 
   <p>
     <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.4"><img alt="Versão 0.5.4 beta" src="https://img.shields.io/badge/versão-0.5.4%20beta-147965?style=flat-square"></a>
-    <a href="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml"><img alt="Testes do pacote" src="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml/badge.svg"></a>
+    <a href="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml"><img alt="Estado dos testes" src="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml/badge.svg"></a>
     <img alt="Português brasileiro" src="https://img.shields.io/badge/idioma-PT--BR-152B30?style=flat-square">
   </p>
 
   <p>
-    <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip"><img alt="Baixar Ideário" src="https://img.shields.io/badge/BAIXAR%20O%20IDEÁRIO-152B30?style=for-the-badge"></a>
-    <a href="docs/INSTALACAO.md"><img alt="Como começar" src="https://img.shields.io/badge/COMO%20COMEÇAR-147965?style=for-the-badge"></a>
-    <a href="#algumas-coisas-que-você-pode-pedir"><img alt="Ver exemplos" src="https://img.shields.io/badge/VER%20EXEMPLOS-455D60?style=for-the-badge"></a>
+    <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip"><img alt="Baixar o Ideário" src="https://img.shields.io/badge/BAIXAR%20IDEÁRIO-152B30?style=for-the-badge"></a>
+    <a href="docs/INSTALACAO.md"><img alt="Instruções de instalação" src="https://img.shields.io/badge/INSTALAÇÃO-147965?style=for-the-badge"></a>
+    <a href="#exemplos-de-uso"><img alt="Exemplos de uso" src="https://img.shields.io/badge/EXEMPLOS-455D60?style=for-the-badge"></a>
   </p>
 </div>
 
----
+## Apresentação
 
-## As boas ideias nem sempre chegam prontas
+O **Ideário** é um plugin para o ChatGPT dedicado à elaboração e à organização de ideias. Seu propósito é preservar o contexto em que uma proposta surgiu, examinar suas possibilidades e acompanhar seu desenvolvimento, sem tratar uma hipótese inicial como decisão definitiva.
 
-Às vezes você tem uma ideia no meio de uma conversa. Noutra semana aparece uma parecida. Mais tarde, surge uma dúvida que muda tudo.
+Uma ideia nem sempre se desenvolve de maneira linear. Ela pode ser retomada após algum tempo, adquirir novos elementos, entrar em conflito com outras propostas ou revelar dificuldades que não estavam evidentes no início. O Ideário procura tornar esse percurso mais claro, reunindo análise, organização e possibilidades de experimentação.
 
-O **Ideário** foi feito para acompanhar esse caminho. Ele ajuda a organizar o raciocínio, encontrar ligações entre propostas e experimentar possibilidades antes de decidir o que vale a pena levar adiante.
+O projeto não se limita a uma área do conhecimento. Pode ser utilizado na elaboração de atividades educacionais, pesquisas, projetos técnicos, narrativas, objetos, processos e outras propostas em diferentes estágios de desenvolvimento.
 
-Não precisa ser uma ideia de aplicativo. Pode ser uma atividade de aula, um objeto, uma pesquisa, uma história, uma mudança num projeto ou alguma coisa que você ainda nem sabe nomear direito.
+## Recursos
 
-## O que você pode fazer com ele
+**Análise e elaboração.** A partir de uma descrição inicial, o Ideário auxilia na definição de objetivos, no exame de pressupostos, na identificação de dificuldades e na formulação de alternativas. A análise distingue informações confirmadas de possibilidades ainda não verificadas.
 
-### Conversar com uma ideia — sem precisar defendê-la
+**Relações entre ideias.** Quando há um acervo autorizado, o Ideário pode identificar dependências, divergências e desdobramentos entre propostas. Essas relações também podem ser apresentadas em mapas, acompanhadas das justificativas disponíveis.
 
-Conte o que pensou, mesmo que esteja pela metade. O Ideário pode ajudar a formular melhor a proposta, levantar perguntas, apontar problemas e separar o que você sabe do que ainda está supondo.
+**Protótipos exploratórios.** O Ideário Lab propõe maneiras de compreender e experimentar uma ideia antes de sua execução. Conforme o assunto e os recursos disponíveis, a representação pode assumir a forma de um diagrama, uma explicação interativa, uma simulação simples ou um protótipo de interface. Uma demonstração não é apresentada como implementação comprovada.
 
-**Por exemplo:** você quer inventar uma atividade para ensinar um assunto difícil, mas não sabe se ela funcionaria. Em vez de receber apenas elogios, pode pedir para discutir as limitações e encontrar maneiras de testá-la.
+**Organização do acervo.** As ideias podem ser estruturadas em fichas e organizadas por projeto. O registro em GitHub ou Google Drive depende dos conectores disponíveis e da autorização do usuário.
 
-### Encontrar conexões que estavam passando despercebidas
+## Exemplos de uso
 
-Quando você dá acesso a um acervo, o Ideário pode procurar relações entre ideias: uma que depende de outra, uma proposta que evoluiu ou duas alternativas que entram em conflito.
+Os pedidos podem ser formulados em linguagem natural, sem necessidade de conhecer uma sintaxe específica.
 
-Ele também pode **mostrar essas relações num mapa**, sem transformar tudo numa lista interminável de fichas.
+> **Desenvolver uma proposta:** “Ideário, tenho uma ideia para uma atividade de História. Ajude-me a organizá-la, identificar dificuldades e considerar alternativas.”
 
-### Experimentar antes de construir
+> **Examinar relações:** “Compare estas ideias do meu projeto e mostre quais se complementam, quais dependem de outras e onde existem divergências.”
 
-O **Ideário Lab** ajuda a pensar como uma ideia poderia funcionar. Dependendo do assunto e dos recursos disponíveis, isso pode virar uma explicação com escolhas, um diagrama, uma simulação simples ou um protótipo de interface.
+> **Experimentar um conceito:** “Elabore um protótipo que permita compreender esta ideia e observar como diferentes escolhas alteram seus resultados.”
 
-A intenção não é produzir uma tela bonita por produzir. É ajudar você a descobrir *o que aconteceria se...* — e também o que ainda não dá para afirmar.
+> **Registrar uma ideia:** “Organize esta proposta em uma ficha e apresente o conteúdo para minha revisão antes de salvá-lo.”
 
-## Algumas coisas que você pode pedir
+O comando textual `/ideario-sugerir` também pode ser utilizado para solicitar sugestões relacionadas ao contexto. Trata-se de uma instrução de conversa, não de um comando nativo da interface do ChatGPT.
 
-Você pode escrever normalmente no ChatGPT, por exemplo:
+## Instalação
 
-<details>
-<summary><strong>Quero desenvolver uma ideia</strong></summary>
+A versão distribuída atualmente é a **0.5.4 (beta)**.
 
-> Ideário, pensei numa maneira diferente de fazer uma atividade de História. Me ajuda a encontrar os pontos fracos antes de eu preparar a aula?
+1. Acesse a [página da versão](https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.4) e baixe o arquivo [`ideario-contextual-v0.5.4.zip`](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip).
+2. Consulte as [instruções de instalação](docs/INSTALACAO.md) para verificar a compatibilidade com seu ambiente. A importação desse tipo de pacote não está disponível em todas as contas.
+3. Após disponibilizar o plugin, inicie uma conversa descrevendo a ideia que deseja desenvolver. A configuração de um acervo é opcional para as primeiras explorações.
 
-</details>
+O ZIP da release é o pacote de distribuição do Ideário. Os arquivos denominados *Source code*, fornecidos automaticamente pelo GitHub, têm outra finalidade.
 
-<details>
-<summary><strong>Quero ver o que minhas ideias têm em comum</strong></summary>
+## Privacidade e registro de informações
 
-> Ideário, compare as ideias que tenho sobre esse projeto. Mostre o que se conecta, o que depende de quê e o que ainda é só hipótese.
+A análise de uma ideia **não autoriza seu armazenamento**. Antes de criar ou alterar uma ficha, um mapa ou um protótipo, o Ideário deve apresentar o conteúdo e solicitar aprovação específica para a gravação e seu destino.
 
-</details>
+O consentimento do usuário constitui uma condição para qualquer registro. O plugin não mantém servidor ou banco de dados próprios. O armazenamento, quando utilizado, ocorre nos serviços conectados e está sujeito às permissões e políticas desses serviços.
 
-<details>
-<summary><strong>Quero experimentar um conceito</strong></summary>
+Para informações adicionais, consulte a [política de privacidade](PRIVACIDADE.md) e as [orientações de segurança](SECURITY.md).
 
-> Ideário, cria uma experiência simples para eu entender essa ideia na prática. Quero fazer escolhas e descobrir por que os resultados mudam.
+## Estado do projeto
 
-</details>
+O Ideário encontra-se em desenvolvimento. A versão atual reúne habilidades de análise, organização, sugestão, visualização de relações e prototipagem orientada à compreensão.
 
-<details>
-<summary><strong>Quero guardar uma ideia</strong></summary>
+Ainda não há um painel permanente de acompanhamento, execução tridimensional garantida ou validação completa de instalação e isolamento de dados entre contas independentes. A disponibilidade do pacote no GitHub também não significa aprovação no diretório oficial de plugins do ChatGPT.
 
-> Ideário, organiza essa ideia numa ficha e me mostra como ela vai ficar. Só salve depois da minha aprovação.
+Essas limitações estão documentadas para distinguir as possibilidades atuais do projeto de suas etapas futuras.
 
-</details>
-
-O atalho textual \`/ideario-sugerir\` também pede sugestões relacionadas ao contexto. Ele **não é um comando nativo instalado no ChatGPT**.
-
-## Como começar
-
-**1.** [Baixe o ZIP da versão 0.5.4](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.4/ideario-contextual-v0.5.4.zip). Escolha o arquivo \`ideario-contextual-v0.5.4.zip\` da release, não o “Source code” que o GitHub oferece automaticamente.
-
-**2.** Confira o [guia de instalação](docs/INSTALACAO.md). O Ideário é um pacote de habilidades para o ChatGPT: **a possibilidade de importá-lo depende dos recursos disponíveis na sua conta ou ambiente**. Baixar o ZIP, sozinho, não significa que ele esteja instalado.
-
-**3.** Quando o plugin estiver disponível, comece com:
-
-> **Ideário, vamos organizar minhas ideias.**
-
-Você pode usar a conversa para explorar possibilidades mesmo sem configurar um acervo. Para guardar fichas, o Ideário pode trabalhar com seu GitHub ou Google Drive, desde que você tenha os conectores apropriados.
-
-## Suas ideias continuam sendo suas
-
-O Ideário não foi feito para gravar tudo o que você diz. Antes de salvar uma ficha, alterar um arquivo ou guardar um protótipo, ele deve **mostrar o que pretende registrar e pedir sua aprovação**.
-
-O pacote não traz um servidor ou banco de dados próprio. Quando você conecta um acervo, os arquivos ficam no serviço escolhido, sob as permissões da sua conta. Isso não substitui as regras de privacidade do ChatGPT, GitHub ou Google Drive.
-
-[Como funciona a privacidade](PRIVACIDADE.md) · [Segurança](SECURITY.md)
-
-## Onde o projeto está hoje
-
-Esta é uma **versão beta**. Já existem habilidades para discutir ideias, sugerir caminhos, criar mapas sob demanda, organizar fichas e propor protótipos explicativos.
-
-Algumas coisas ainda estão em aberto:
-
-- Não existe um painel permanente que acompanhe sozinho todas as suas ideias.
-- A experiência 3D e a execução com Three.js não estão disponíveis de maneira garantida.
-- Precisamos testar melhor o uso e o isolamento dos dados com contas independentes.
-- O ZIP publicado aqui não significa que o plugin tenha sido aprovado no diretório oficial do ChatGPT.
-
-Prefiro deixar esses limites claros a prometer uma experiência que o projeto ainda não oferece.
-
-## Quer acompanhar ou ajudar?
+## Documentação e participação
 
 <p>
-  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases"><img alt="Ver versões" src="https://img.shields.io/badge/VER%20VERSÕES-152B30?style=for-the-badge"></a>
-  <a href="https://github.com/joaohenrique7950/projeto-ideario/issues/new/choose"><img alt="Contar um problema ou sugerir algo" src="https://img.shields.io/badge/DEIXAR%20UMA%20IDEIA-147965?style=for-the-badge"></a>
-  <a href="CONTRIBUTING.md"><img alt="Contribuir" src="https://img.shields.io/badge/CONTRIBUIR-455D60?style=for-the-badge"></a>
-  <a href="SUPPORT.md"><img alt="Pedir ajuda" src="https://img.shields.io/badge/PEDIR%20AJUDA-657979?style=for-the-badge"></a>
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases"><img alt="Versões publicadas" src="https://img.shields.io/badge/VERSÕES-152B30?style=for-the-badge"></a>
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/issues/new/choose"><img alt="Relatar um problema ou sugerir uma melhoria" src="https://img.shields.io/badge/QUESTÕES%20E%20SUGESTÕES-147965?style=for-the-badge"></a>
+  <a href="CONTRIBUTING.md"><img alt="Orientações para contribuir" src="https://img.shields.io/badge/CONTRIBUIÇÃO-455D60?style=for-the-badge"></a>
+  <a href="SUPPORT.md"><img alt="Suporte" src="https://img.shields.io/badge/SUPORTE-657979?style=for-the-badge"></a>
 </p>
 
-Se quiser conhecer a parte técnica, veja [como o Ideário está organizado](docs/ARQUITETURA.md), [o que mudou em cada versão](CHANGELOG.md) e [o que já foi testado](REFERENCIA_DE_TESTES.md).
+As informações sobre a estrutura do plugin estão em [Arquitetura](docs/ARQUITETURA.md). O histórico das versões encontra-se no [Changelog](CHANGELOG.md), e os testes realizados e pendentes estão descritos em [Estado dos testes](REFERENCIA_DE_TESTES.md).
 
 ---
 
 <div align="center">
-  <sub>Ideário · v0.5.4 beta · feito para ajudar ideias a crescer, não para apressá-las.</sub>
+  <sub>Ideário · versão 0.5.4 beta</sub>
 </div>
