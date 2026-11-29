@@ -1,64 +1,98 @@
-# Ideário — ideias conectadas e protótipos exploráveis
+<div align="center">
+  <img src="assets/readme-hero.svg" alt="Ideário — ideias em movimento, com contexto" width="100%" />
+</div>
 
-![Marca do Ideário](assets/ideario-mark.svg)
+<div align="center">
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.3"><img alt="MVP beta v0.5.3" src="https://img.shields.io/badge/versão-v0.5.3%20beta-147965?style=flat-square" /></a>
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml"><img alt="CI do Ideário" src="https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml/badge.svg" /></a>
+  <a href="docs/INSTALACAO.md"><img alt="Português" src="https://img.shields.io/badge/idioma-PT--BR-152B30?style=flat-square" /></a>
+  <a href="docs/LICENCIAMENTO.md"><img alt="Licenciamento pendente" src="https://img.shields.io/badge/licença-pendente-657979?style=flat-square" /></a>
+</div>
 
-**MVP beta · v0.5.3 · Português · Plugin de habilidades para ChatGPT**
+<div align="center">
+  <strong>Descubra ideias. Entenda conexões. Explore possibilidades.</strong><br />
+  Um plugin de habilidades para analisar, organizar e prototipar ideias com fontes, contexto e consentimento.
+</div>
 
-O **Ideário** ajuda a descobrir, analisar, organizar, relacionar e explorar ideias de qualquer área. Seu **Ideário Lab** transforma conceitos em experiências de compreensão, escolhas e contraprovas, usando os recursos efetivamente disponíveis no ambiente.
+<p align="center">
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.3/ideario-contextual-v0.5.3.zip"><img alt="Baixar Ideário" src="https://img.shields.io/badge/BAIXAR%20IDEÁRIO-152B30?style=for-the-badge" /></a>
+  <a href="docs/INSTALACAO.md"><img alt="Guia de instalação" src="https://img.shields.io/badge/COMO%20USAR-455D60?style=for-the-badge" /></a>
+</p>
 
-[![Validação](https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml/badge.svg)](https://github.com/joaohenrique7950/projeto-ideario/actions/workflows/ci.yml)
-[![Primeira versão](https://img.shields.io/badge/release-v0.5.3--beta-orange)](https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.3)
+<p align="center">
+  <a href="#três-movimentos-uma-ideia">Funcionalidades</a> ·
+  <a href="#instalação-e-primeiros-passos">Primeiros passos</a> ·
+  <a href="docs/ARQUITETURA.md">Arquitetura</a> ·
+  <a href="SUPPORT.md">Suporte</a>
+</p>
 
-## 📦 Download e instalação
+---
 
-**[Baixar a versão v0.5.3 (ZIP do plugin)](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.3/ideario-contextual-v0.5.3.zip)** · [Notas da versão](https://github.com/joaohenrique7950/projeto-ideario/releases/tag/v0.5.3)
+## Três movimentos, uma ideia
 
-1. Entre em **Releases** e obtenha `ideario-contextual-v0.5.3.zip` (não o ZIP de código-fonte automático do GitHub).
-2. Importe o pacote **somente se seu ambiente ChatGPT oferecer instalação/importação compatível**. O download sozinho não instala o plugin. Consulte [instalação e requisitos](docs/INSTALACAO.md).
-3. No ChatGPT, solicite: **“Ideário, configure meu acervo”**.
+| Explorar | Conectar | Experimentar |
+|:--|:--|:--|
+| **Ideias com contexto.** Investiga problemas, hipóteses e alternativas sem inventar evidências. | **Mapas de relações.** Mostra como propostas, decisões e projetos se relacionam, com fontes e estados separados. | **Ideário Lab.** Transforma conceitos em demonstrações compreensíveis, escolhas e contraprovas quando o ambiente permite. |
+| Sugestões com TL;DR explicativo, comparação e rastreabilidade. | Organização por projeto/categoria no próprio acervo. | Texto, diagramas, experiências interativas ou formatos visuais adequados à ideia. |
 
-> **Atenção:** este repositório distribui o pacote de habilidades em **beta**, não uma aplicação independente ou plugin listado/aprovado no diretório público do ChatGPT. A instalação pode não estar disponível em todas as contas.
+O Ideário não transforma ideias automaticamente em produtos prontos: os protótipos distinguem **conceito, hipótese, código gerado, teste executado e implementação real**.
 
-## ✨ Funcionalidades
+## Instalação e primeiros passos
 
-| Recurso | O que faz |
-|---|---|
-| **Ideias contextuais** | Analisa propostas e sugere relações sustentadas por evidência |
-| **`/sugerir`** | TL;DR explicativo e recomendações conectadas |
-| **Mapas de ideias** | Mostra dependências, vínculos e estados, com foco mobile-first |
-| **Ideário Lab** | Demonstra conceitos com linguagem natural, escolhas e contraprovas |
-| **Organização** | Propõe projetos e categorias; grava somente com consentimento |
-| **Acervo próprio** | GitHub (Markdown) ou Google Drive (Docs nativos) quando conectados |
+**1. Baixe o plugin beta:** [ideario-contextual-v0.5.3.zip](https://github.com/joaohenrique7950/projeto-ideario/releases/download/v0.5.3/ideario-contextual-v0.5.3.zip). O ZIP da release é diferente do ZIP de código-fonte gerado automaticamente pelo GitHub.
 
-Os comandos `/sugerir` e `/ideario-*` são **aliases textuais de conversa**, não comandos globais instalados no cliente.
+**2. Confira compatibilidade:** a importação depende de um ambiente ChatGPT com suporte a pacotes de habilidades. Baixar um ZIP **não instala automaticamente** o plugin. Leia o [guia de instalação](docs/INSTALACAO.md).
 
-### Exemplo de uso
+**3. Inicie o uso:** peça **“Ideário, configure meu acervo”**. O GitHub ou o Google Drive são opcionais para começar a explorar; para salvar, é necessária conexão da sua própria conta e confirmação explícita de cada gravação.
 
-> “Ideário, analise esta ideia de uma atividade didática para explicar causalidade. Mostre como ela se conecta às minhas outras propostas e crie um protótipo que eu consiga experimentar.”
+**4. Experimente:**
 
-## 🔐 Privacidade e consentimento
+```text
+Ideário, analise esta ideia e identifique suas relações com outras propostas.
+Ideário, mostre um mapa compacto das conexões que possuem evidência.
+Ideário, crie um protótipo para eu compreender e experimentar esta ideia.
+/ideario-sugerir
+```
 
-O Ideário **não inclui servidor, banco, telemetria ou credenciais próprias**. Cada pessoa utiliza seu próprio GitHub ou Google Drive, quando disponível. Leitura de dados privados depende de conectores autorizados. **Nenhum mapa, ficha ou protótipo é salvo automaticamente**: prévia e aprovação são exigidas por operação e destino. Dados pessoais sensíveis requerem permissão específica.
+Os comandos com `/` são **atalhos textuais**, não comandos globais nativos da interface.
 
-O repositório **não contém acervos de ideias de usuários**. Confira [Privacidade](PRIVACIDADE.md) e [Consentimento](references/FLUXOS_DE_CONSENTIMENTO.md).
+## Privacidade não é uma opção extra
 
-## 🧪 Limitações do beta
+O Ideário não traz backend, banco de dados ou telemetria próprios. Usa fontes e conectores **realmente disponíveis** ao usuário; nenhum mapa, ficha ou protótipo é gravado sem prévia e autorização do artefato e destino. Dados sensíveis exigem cuidado e consentimento específicos.
 
-- Funciona como **plugin de habilidades (skills-only)**, sem painel MCP persistente, backend ou grafo gravado em segundo plano.
-- Three.js, execução de código e experiências 3D **não são garantidos**: dependem do ambiente e devem ser verificadas.
-- Não fornece avaliação psicométrica validada nem comprova experimentalmente ideias.
-- Testes completos com duas contas independentes e GitHub/Drive ainda são necessários antes de declarar maturidade para publicação geral.
-- O código-fonte ainda **não tem licença de código aberto definida**; confira [Licenciamento](docs/LICENCIAMENTO.md).
+[Política de privacidade](PRIVACIDADE.md) · [Fluxos de consentimento](references/FLUXOS_DE_CONSENTIMENTO.md) · [Segurança](SECURITY.md)
 
-## 🛠️ Desenvolvimento
+## O que está pronto — e o que ainda não está
+
+| Disponível | Em desenvolvimento / não validado |
+|:--|:--|
+| Skills de análise, sugestão, organização e prototipagem contextual | Painel persistente e backend independente |
+| Mapas sob demanda com fontes e limites declarados | Execução Three.js universal / 3D garantido |
+| Fluxos consentidos para GitHub ou Drive, quando conectados | Testes de instalação e isolamento entre duas contas |
+| Primeiro lançamento distribuído como **beta** | Publicação aprovada no diretório oficial do ChatGPT |
+
+Não apresentamos métricas ou validações de aprendizagem que não tenham sido realizadas. Confira [critérios e evidências](REFERENCIA_DE_TESTES.md).
+
+## Código, documentação e comunidade
+
+<p>
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/releases"><img alt="Releases" src="https://img.shields.io/badge/RELEASES-152B30?style=for-the-badge" /></a>
+  <a href="https://github.com/joaohenrique7950/projeto-ideario/issues/new/choose"><img alt="Reportar problema" src="https://img.shields.io/badge/REPORTAR%20BUG-455D60?style=for-the-badge" /></a>
+  <a href="CONTRIBUTING.md"><img alt="Contribuir" src="https://img.shields.io/badge/CONTRIBUIR-147965?style=for-the-badge" /></a>
+  <a href="CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/CHANGELOG-657979?style=for-the-badge" /></a>
+</p>
+
+**Desenvolvimento local** (com Python e os requisitos do pacote):
 
 ```bash
 python scripts/verify_package.py
 python scripts/package_plugin.py --tag v0.5.3 --output ideario-contextual-v0.5.3.zip
 ```
 
-Versão da distribuição: `0.5.3` nos manifestos, tag `v0.5.3` e **pré-release (beta)** no GitHub.
+> O código do projeto ainda não possui licença open source definida. Publicação no GitHub não equivale a permissão geral de redistribuição comercial. Consulte [Licenciamento](docs/LICENCIAMENTO.md).
 
-Consulte [Arquitetura](docs/ARQUITETURA.md), [Contribuição](CONTRIBUTING.md), [Segurança](SECURITY.md), [Suporte](SUPPORT.md), [Changelog](CHANGELOG.md) e [Release notes](RELEASE_NOTES.md).
+---
 
-**Repositório público para o pacote, não para o acervo pessoal.**
+<div align="center">
+  <sub>Ideário · ideias em movimento, com contexto · MVP beta v0.5.3</sub>
+</div>
